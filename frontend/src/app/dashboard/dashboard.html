@@ -1,0 +1,255 @@
+<mat-toolbar class="toolbar">
+
+    <div class="logo">
+
+        🔐 <span>CipherVault</span>
+
+    </div>
+
+    <span class="spacer"></span>
+
+    <button
+        mat-raised-button
+        color="warn"
+        (click)="logout()">
+
+        <mat-icon>logout</mat-icon>
+
+        Logout
+
+    </button>
+
+</mat-toolbar>
+
+
+<div class="container">
+
+
+    <!-- WELCOME -->
+
+    <mat-card class="welcome-card">
+
+        <h1>Welcome Back</h1>
+
+        <p>
+            Securely upload, encrypt, share and download your files.
+        </p>
+
+    </mat-card>
+
+
+    <!-- UPLOAD -->
+
+    <mat-card class="upload-card">
+
+        <h2>
+
+            <mat-icon>cloud_upload</mat-icon>
+
+            Upload File
+
+        </h2>
+
+        <input
+            type="file"
+            (change)="onFileSelected($event)">
+
+        <br><br>
+
+        <button
+            mat-raised-button
+            color="primary"
+            (click)="uploadFile()">
+
+            <mat-icon>upload</mat-icon>
+
+            Upload
+
+        </button>
+
+    </mat-card>
+
+
+    <!-- MY FILES -->
+
+    <mat-card class="files-card">
+
+        <h2>
+
+            <mat-icon>folder</mat-icon>
+
+            My Files
+
+        </h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Name</th>
+
+                    <th>Type</th>
+
+                    <th>Size</th>
+
+                    <th>Download</th>
+
+                    <th>Share</th>
+
+                    <!-- ONLY NEW COLUMN -->
+                    <th>Delete</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <tr *ngFor="let file of files">
+
+                    <td>
+                        {{file.fileName}}
+                    </td>
+
+                    <td>
+                        {{file.fileType}}
+                    </td>
+
+                    <td>
+                        {{file.fileSize}}
+                    </td>
+
+
+                    <!-- DOWNLOAD -->
+
+                    <td>
+
+                        <button
+                            mat-icon-button
+                            color="primary"
+                            (click)="downloadFile(file)">
+
+                            <mat-icon>
+                                download
+                            </mat-icon>
+
+                        </button>
+
+                    </td>
+
+
+                    <!-- SHARE -->
+
+                    <td>
+
+                        <button
+                            mat-icon-button
+                            color="accent"
+                            (click)="shareFile(file)">
+
+                            <mat-icon>
+                                share
+                            </mat-icon>
+
+                        </button>
+
+                    </td>
+
+
+                    <!-- DELETE - ONLY NEW BUTTON -->
+
+                    <td>
+
+                        <button
+                            mat-icon-button
+                            color="warn"
+                            (click)="deleteFile(file)">
+
+                            <mat-icon>
+                                delete
+                            </mat-icon>
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </mat-card>
+
+
+    <!-- SHARED WITH ME -->
+
+    <mat-card class="files-card">
+
+        <h3>
+            🤝 Shared With Me
+        </h3>
+
+        <table
+            border="1"
+            width="100%">
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        File Name
+                    </th>
+
+                    <th>
+                        Shared By
+                    </th>
+
+                    <th>
+                        Download
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <tr *ngFor="let file of sharedFiles">
+
+                    <td>
+                        {{file.fileName}}
+                    </td>
+
+                    <td>
+                        {{file.ownerEmail}}
+                    </td>
+
+                    <td>
+
+                        <button
+                            mat-raised-button
+                            color="primary"
+                            (click)="downloadSharedFile(file)">
+
+                            Download
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </mat-card>
+
+
+</div>

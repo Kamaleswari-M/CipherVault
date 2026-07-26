@@ -1,0 +1,61 @@
+# ==============================
+# SECRETS
+# ==============================
+.env
+*.env
+application-secret.properties
+
+# ==============================
+# RSA KEYS - NEVER PUSH
+# ==============================
+keys/
+backend/keys/
+*.key
+*.pem
+
+# ==============================
+# ENCRYPTED / UPLOADED FILES
+# ==============================
+uploads/
+encrypted/
+temp/
+
+backend/uploads/
+backend/encrypted/
+backend/temp/
+
+# ==============================
+# MAVEN
+# ==============================
+target/
+backend/target/
+
+# ==============================
+# ANGULAR / NODE
+# ==============================
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.angular/
+
+# ==============================
+# IDE
+# ==============================
+.vscode/
+.idea/
+*.iml
+
+# ==============================
+# OS
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# LOGS
+# ==============================
+*.log
+
+# Spring Boot secrets
+backend/src/main/resources/application.properties

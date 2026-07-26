@@ -1,0 +1,75 @@
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <h2 class="logo">
+    CipherVault
+</h2>
+
+<h3>
+    Create Account
+</h3>
+
+        <form [formGroup]="registerForm"
+              (ngSubmit)="register()">
+
+            <mat-form-field appearance="outline">
+
+                <mat-label>Name</mat-label>
+
+                <input
+                    matInput
+                    formControlName="name">
+
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+
+                <mat-label>Email</mat-label>
+
+                <input
+                    matInput
+                    type="email"
+                    formControlName="email">
+
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+
+                <mat-label>Password</mat-label>
+
+                <input
+                    matInput
+                    type="password"
+                    formControlName="password">
+
+            </mat-form-field>
+
+            <button
+                mat-raised-button
+                color="primary"
+                type="submit">
+
+                <mat-icon>person_add</mat-icon>
+
+                Create Account
+
+            </button>
+
+        </form>
+
+        <p class="bottom-text">
+
+            Already have an account?
+
+            <a routerLink="/login">
+
+                Login
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>

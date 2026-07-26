@@ -1,0 +1,389 @@
+/* =========================================
+   DASHBOARD PAGE
+========================================= */
+
+:host {
+    display: block;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at 25% 0%,
+            #244eb5 0%,
+            #10295f 28%,
+            #07172f 60%,
+            #020b19 100%
+        );
+
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+
+/* =========================================
+   TOP TOOLBAR
+========================================= */
+
+.toolbar {
+    height: 64px;
+
+    background: #ffffff !important;
+
+    color: #1976d2 !important;
+
+    padding: 0 6%;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+}
+
+
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    color: #1976d2;
+}
+
+
+.spacer {
+    flex: 1;
+}
+
+
+.toolbar button {
+    border-radius: 25px !important;
+
+    padding: 0 20px;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.container {
+    width: 86%;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    padding: 35px 0 60px;
+}
+
+
+/* =========================================
+   WELCOME SECTION
+========================================= */
+
+.welcome-card {
+    background: transparent !important;
+
+    box-shadow: none !important;
+
+    border: none !important;
+
+    padding: 0 0 20px !important;
+
+    margin-bottom: 10px !important;
+
+    color: white !important;
+}
+
+
+.welcome-card h1 {
+    margin: 0;
+
+    font-size: 36px;
+
+    font-weight: 700;
+
+    color: white;
+}
+
+
+.welcome-card p {
+    margin-top: 5px;
+
+    color: #c9d8f5;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   COMMON CARD DESIGN
+========================================= */
+
+.upload-card,
+.files-card {
+    background: #ffffff !important;
+
+    color: #172033 !important;
+
+    border-radius: 20px !important;
+
+    padding: 28px !important;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.18) !important;
+}
+
+
+/* =========================================
+   UPLOAD CARD
+========================================= */
+
+.upload-card h2 {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 0;
+
+    color: #172033;
+
+    font-size: 22px;
+}
+
+
+.upload-card h2 mat-icon {
+    color: #1976d2;
+}
+
+
+.upload-card input[type="file"] {
+    display: block;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 25px;
+
+    margin: 20px 0;
+
+    border: 2px dashed #a9c9f5;
+
+    border-radius: 15px;
+
+    background: #f7faff;
+
+    cursor: pointer;
+}
+
+
+.upload-card > button {
+    width: 100%;
+
+    height: 48px;
+
+    border-radius: 25px !important;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    background: #1976d2 !important;
+
+    color: white !important;
+}
+
+
+/* =========================================
+   FILE CARDS
+========================================= */
+
+.files-card h2,
+.files-card h3 {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 0;
+
+    margin-bottom: 22px;
+
+    font-size: 22px;
+
+    color: #172033;
+}
+
+
+/* =========================================
+   TABLE
+========================================= */
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    border: none !important;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+}
+
+
+thead {
+    background: #1976d2;
+
+    color: white;
+}
+
+
+th {
+    padding: 16px;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    border: none !important;
+}
+
+
+td {
+    padding: 16px;
+
+    text-align: center;
+
+    color: #333;
+
+    background: white;
+
+    border: none !important;
+
+    border-bottom: 1px solid #e8edf5 !important;
+}
+
+
+tbody tr {
+    transition: background 0.2s ease;
+}
+
+
+tbody tr:hover td {
+    background: #f3f7fd;
+}
+
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.files-card button {
+    border-radius: 22px !important;
+}
+
+
+/* DOWNLOAD */
+
+.files-card button[color="primary"] {
+    color: #1976d2;
+}
+
+
+/* SHARE */
+
+.files-card button[color="accent"] {
+    color: #2e9d61;
+}
+
+
+/* DELETE */
+
+.files-card button[color="warn"] {
+    color: #e53935;
+}
+
+
+/* =========================================
+   ANGULAR MATERIAL ICON ALIGNMENT
+========================================= */
+
+mat-icon {
+    vertical-align: middle;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .container {
+        width: 94%;
+
+        padding-top: 25px;
+    }
+
+
+    .welcome-card h1 {
+        font-size: 29px;
+    }
+
+
+    .upload-card,
+    .files-card {
+        padding: 20px !important;
+    }
+
+
+    .files-card {
+        overflow-x: auto;
+    }
+
+
+    table {
+        min-width: 700px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .toolbar {
+        padding: 0 15px;
+    }
+
+
+    .logo {
+        font-size: 20px;
+    }
+
+
+    .container {
+        width: 94%;
+    }
+
+
+    .welcome-card h1 {
+        font-size: 26px;
+    }
+
+}

@@ -1,0 +1,71 @@
+<div class="otp-container">
+
+    <div class="otp-card">
+
+        <h1>CipherVault</h1>
+
+        <h2>Verify OTP</h2>
+
+        <p class="subtitle">
+            Enter your email and the OTP sent to your registered email
+        </p>
+
+        <form
+            [formGroup]="otpForm"
+            (ngSubmit)="verifyOtp()">
+
+            <!-- EMAIL -->
+            <mat-form-field appearance="outline">
+
+                <mat-label>Email</mat-label>
+
+                <input
+                    matInput
+                    type="email"
+                    formControlName="email"
+                    placeholder="Enter your registered email">
+
+            </mat-form-field>
+
+
+            <!-- OTP -->
+            <mat-form-field appearance="outline">
+
+                <mat-label>OTP</mat-label>
+
+                <input
+                    matInput
+                    type="text"
+                    formControlName="otp"
+                    placeholder="Enter OTP">
+
+            </mat-form-field>
+
+
+            <!-- VERIFY BUTTON -->
+            <button
+                class="verify-button"
+                mat-raised-button
+                color="primary"
+                type="submit">
+
+                Verify OTP
+
+            </button>
+
+        </form>
+
+
+        <p class="bottom-text">
+
+            Already verified?
+
+            <a routerLink="/login">
+                Login
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
