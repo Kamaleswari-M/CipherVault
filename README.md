@@ -1,6 +1,4 @@
-# Encryption-Of-Data-At-Rest
-
-# 🔐 CipherVault
+# CipherVault
 
 CipherVault is a secure file storage and sharing application designed to protect data at rest using hybrid encryption. The system allows users to securely upload, store, download, share, and delete files while ensuring that sensitive file data remains encrypted on the server.
 
