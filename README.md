@@ -72,7 +72,7 @@ Store Encrypted File + Encrypted AES Key
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Kamaleswari-M/CipherVault
 
 cd CipherVault
 ```
@@ -145,31 +145,7 @@ Dashboard
 Upload / Download / Share / Delete Files
 ```
 
-## Screenshots
 
-### Registration Page
-
-<!-- Add registration screenshot here -->
-
-### OTP Verification
-
-<!-- Add OTP verification screenshot here -->
-
-### Login Page
-
-<!-- Add login screenshot here -->
-
-### Dashboard
-
-<!-- Add dashboard screenshot here -->
-
-### File Sharing
-
-<!-- Add file sharing screenshot here -->
-
-### Forgot Password
-
-<!-- Add forgot password screenshot here -->
 
 ## Security
 
